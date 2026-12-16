@@ -1,8 +1,8 @@
-# Tienda a trabajar: impulso tienda (impultienda)
+# Tienda a trabajar: impultienda ("impulso tienda")
 
 Fecha: 2026-12-16
 
-- El usuario indicó "impulso tienda" como la tienda a analizar; dice que la cuenta es la que tiene abierta en Google Chrome.
-- Al 2026-12-16 el conector de Shopify pedía iniciar sesión de nuevo y no había herramientas para manejar Chrome desde el chat, así que no se pudo entrar.
-- El mismo día el usuario avisó que ya lo había conectado, pero en el chat mxqh8na9lwv9n seguía pidiendo iniciar sesión. Posible causa sin confirmar: conectado en otra cuenta de Claude, o el chat no tomó la conexión nueva.
+- La tienda a analizar está en **Impultienda**, NO en Shopify (lo aclaró el usuario). Impultienda es un software para vender productos digitales que reemplaza a Shopify: el conector de Shopify no sirve para esta tienda.
+- La cuenta está en Google Chrome, perfil "DIEGO D'Amico". Chrome abre primero en el selector de perfiles.
+- Desde el chat no hay control del navegador; sí se puede sacar captura de pantalla con PowerShell. Forma de trabajo propuesta: el usuario deja el panel a la vista y se captura.
 - Faltan: link público, país y CPA objetivo.

@@ -3,4 +3,4 @@
 Ruta del proyecto: C:\Users\ADMIN\AppData\Roaming\Duo\entornos\general
 
 ## Notas
-- tienda-principal.md — impulso tienda (impultienda): tienda a analizar, estado del acceso y datos que faltan (2026-12-16)
+- tienda-principal.md — tienda en Impultienda (no es Shopify): cómo ver la cuenta en Chrome y datos que faltan (2026-12-16)
