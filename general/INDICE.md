@@ -7,4 +7,5 @@ Ruta del proyecto: C:\Users\ADMIN\AppData\Roaming\Duo\entornos\general
 - tienda-principal.md — tienda en Impultienda (no es Shopify): cómo ver la cuenta en Chrome y datos que faltan (2026-12-16)
 - tu-moneda-se-pudre.md — landing HTML entregada en el Escritorio, supuestos y qué falta confirmar (2026-12-17)
 - impultienda-tu-moneda-se-pudre.md — tienda creada en Impultienda, landing y producto cargados, qué falta (2026-12-17)
+- kit-ia-legal.md — qué es la plataforma demo Kit IA Legal para abogados, dónde está y sus módulos (2026-12-18)
 - facebook-tu-moneda-se-pudre.md — perfil, portada y descripción para la página de Facebook, dónde están (2026-12-18)
