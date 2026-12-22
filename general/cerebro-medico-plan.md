@@ -2,7 +2,11 @@
 
 - El usuario decidió: primero borrar las fuentes repetidas, después cargar lo que falta paso a paso.
 - HECHO el 22/12/2026: se borraron 43 repetidas con autorización del usuario; quedaron 27 (guía M00_3 + 26 módulos). 
-- HECHO el 22/12/2026: M13 Diagnóstico por imágenes creado y cargado (28 fuentes). Próximo paso: M14 Laboratorio clínico.
+- HECHO el 22/12/2026: M13 Diagnóstico por imágenes creado y cargado (28 fuentes).
+- HECHO el 22/12/2026: M14 Laboratorio clínico cargado en Markdown (29 fuentes). Próximo paso: M27 Cirugía general y abdomen agudo.
+- MÉTODO para los próximos (carpeta C:\Users\ADMIN\Documents\Cerebro MEDICO): escribir el .md; herramientas\md_a_html.js + Edge para el PDF de lectura; herramientas\md_para_cerebro.js genera para_cargar\*.md; herramientas\cargar_en_medico.ps1 -Archivo ... -Codigo Mxx lo sube. Cargar SOLO el .md de para_cargar, nunca además el PDF.
+- Por qué: Duo parte los .md en los renglones vacíos; md_para_cerebro.js pega módulo y sección a cada bloque. Probado: 143 filas de tabla enteras, ningún título suelto.
+- Trampa: duo_ui.ps1 usa $A, $T y $src; PowerShell no distingue mayúsculas, no usar $a ni $t en el script que lo llama. Al buscar botones, filtrar por ControlType Button (el texto del chat también coincide).
 - PDF en C:\Users\ADMIN\Documents\Cerebro MEDICO; el HTML de origen (plantilla de estilo para los próximos) en la subcarpeta fuentes. Se pasa a PDF con Edge --headless=new --print-to-pdf.
 - Cómo cargar un PDF: UI Automation, cbAgregar → cbSubir → selector de Windows (#32770). El campo del nombre no aparece en UI Automation: usar Win32 GetDlgItem 1148 → ComboBox → Edit con WM_SETTEXT y después WM_COMMAND 1. Verificar en el .json que sume una sola fuente.
 - Respaldo previo: C:\Users\ADMIN\Documents\Respaldo cerebro MEDICO 2026-12-22 (70 fuentes).json
