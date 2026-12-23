@@ -6,7 +6,10 @@
 - HECHO el 22/12/2026: M14 Laboratorio clínico cargado en Markdown (29 fuentes). 
 - HECHO el 22/12/2026: M27, M28, M34, M36, M37 y M46 cargados en Markdown (35 fuentes). Prioritarios completos.
 - HECHO el 22/12/2026: M26, M29, M30 y M31 cargados en Markdown (39 fuentes).
-- HECHO el 22/12/2026: M32, M23, M39 y M40 cargados en Markdown (43 fuentes). Especialidades completas. Próximo paso, cuando lo pida: M41, M43, M44, M45; después M09, M0A-M0D, T1, T4.
+- HECHO el 22/12/2026: M32, M23, M39 y M40 cargados en Markdown (43 fuentes). Especialidades completas.
+- HECHO el 22/12/2026: M41, M43, M44, M45 y M40B (ambiental y del viajero, que la guía pedía en M40 y se había omitido) cargados (48 fuentes). El usuario dijo que el cerebro "anda perfecto". Próximo paso, cuando lo pida: M09 (salud mental y psicología médica), M0A química, M0B física, M0C biología, M0D matemática, T1 glosario, T4 normativa.
+- Residencias: el Examen Único fue derogado por la Res. 555/2026 (Examen Integrado; sólo Nación, FF. AA. y privados adheridos). Revisar M44 cuando salga la convocatoria 2027.
+- Antes de escribir un módulo, leer qué pide la guía M00_3 para ese código.
 - Leyes: verificar siempre en el texto oficial antes de escribir. La Ley 27.802 (B.O. 6/3/2026) cambió el certificado médico laboral (art. 210 LCT: diagnóstico, tratamiento, días y firma digital); está en M40. argentina.gob.ar/normativa se lee bien con Invoke-WebRequest; usar la página /actualizacion, porque /texto trae la versión original.
 - Trampa: no usar "# Parte A" (título de nivel 1) dentro de un módulo: md_para_cerebro.js lo toma como título del módulo y los fragmentos pierden el código Mxx.
 - Fuente oficial usada: Calendario Nacional de Vacunación 2026 (PDF de argentina.gob.ar, 23/12/2025). El resto está escrito con conocimiento general, sin revisión médica.
