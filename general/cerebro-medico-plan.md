@@ -5,7 +5,10 @@
 - HECHO el 22/12/2026: M13 Diagnóstico por imágenes creado y cargado (28 fuentes).
 - HECHO el 22/12/2026: M14 Laboratorio clínico cargado en Markdown (29 fuentes). 
 - HECHO el 22/12/2026: M27, M28, M34, M36, M37 y M46 cargados en Markdown (35 fuentes). Prioritarios completos.
-- HECHO el 22/12/2026: M26, M29, M30 y M31 cargados en Markdown (39 fuentes). El usuario pidió parar ahí y seguir después. Próximo paso, cuando lo pida: M32, M23, M39, M40.
+- HECHO el 22/12/2026: M26, M29, M30 y M31 cargados en Markdown (39 fuentes).
+- HECHO el 22/12/2026: M32, M23, M39 y M40 cargados en Markdown (43 fuentes). Especialidades completas. Próximo paso, cuando lo pida: M41, M43, M44, M45; después M09, M0A-M0D, T1, T4.
+- Leyes: verificar siempre en el texto oficial antes de escribir. La Ley 27.802 (B.O. 6/3/2026) cambió el certificado médico laboral (art. 210 LCT: diagnóstico, tratamiento, días y firma digital); está en M40. argentina.gob.ar/normativa se lee bien con Invoke-WebRequest; usar la página /actualizacion, porque /texto trae la versión original.
+- Trampa: no usar "# Parte A" (título de nivel 1) dentro de un módulo: md_para_cerebro.js lo toma como título del módulo y los fragmentos pierden el código Mxx.
 - Fuente oficial usada: Calendario Nacional de Vacunación 2026 (PDF de argentina.gob.ar, 23/12/2025). El resto está escrito con conocimiento general, sin revisión médica.
 - MÉTODO para los próximos (carpeta C:\Users\ADMIN\Documents\Cerebro MEDICO): escribir el .md; herramientas\md_a_html.js + Edge para el PDF de lectura; herramientas\md_para_cerebro.js genera para_cargar\*.md; herramientas\cargar_en_medico.ps1 -Archivo ... -Codigo Mxx lo sube. Cargar SOLO el .md de para_cargar, nunca además el PDF.
 - Por qué: Duo parte los .md en los renglones vacíos; md_para_cerebro.js pega módulo y sección a cada bloque. Probado: 143 filas de tabla enteras, ningún título suelto.
