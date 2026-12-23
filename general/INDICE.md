@@ -7,5 +7,5 @@ Ruta del proyecto: C:\Users\ADMIN\AppData\Roaming\Duo\entornos\general
 - tienda-principal.md — tienda en Impultienda (no es Shopify): cuenta, producto "Aventura en Ruta" y datos que faltan (2026-12-16)
 - impultienda-tu-moneda-se-pudre.md — "Tu moneda se pudre": landing, tienda en Impultienda, producto cargado y qué falta (2026-12-17)
 - kit-ia-legal.md — qué es la plataforma demo Kit IA Legal para abogados, dónde está y sus módulos (2026-12-18)
-- cerebro-medico-plan.md — cerebro MEDICO: qué repetidas borrar, qué módulos faltan y en qué orden (2026-12-22)
+- cerebro-medico-plan.md — cerebro MEDICO: módulos hechos y faltantes, y método para crearlos y cargarlos (2026-12-22)
 - facebook-tu-moneda-se-pudre.md — perfil, portada y descripción para la página de Facebook, dónde están (2026-12-18)

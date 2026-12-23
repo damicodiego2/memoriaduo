@@ -3,7 +3,9 @@
 - El usuario decidió: primero borrar las fuentes repetidas, después cargar lo que falta paso a paso.
 - HECHO el 22/12/2026: se borraron 43 repetidas con autorización del usuario; quedaron 27 (guía M00_3 + 26 módulos). 
 - HECHO el 22/12/2026: M13 Diagnóstico por imágenes creado y cargado (28 fuentes).
-- HECHO el 22/12/2026: M14 Laboratorio clínico cargado en Markdown (29 fuentes). Próximo paso: M27 Cirugía general y abdomen agudo.
+- HECHO el 22/12/2026: M14 Laboratorio clínico cargado en Markdown (29 fuentes). 
+- HECHO el 22/12/2026: M27, M28, M34, M36, M37 y M46 cargados en Markdown (35 fuentes). Prioritarios completos. Próximo paso: especialidades M26, M29, M30, M31, M32, M23, M39, M40.
+- Fuente oficial usada: Calendario Nacional de Vacunación 2026 (PDF de argentina.gob.ar, 23/12/2025). El resto está escrito con conocimiento general, sin revisión médica.
 - MÉTODO para los próximos (carpeta C:\Users\ADMIN\Documents\Cerebro MEDICO): escribir el .md; herramientas\md_a_html.js + Edge para el PDF de lectura; herramientas\md_para_cerebro.js genera para_cargar\*.md; herramientas\cargar_en_medico.ps1 -Archivo ... -Codigo Mxx lo sube. Cargar SOLO el .md de para_cargar, nunca además el PDF.
 - Por qué: Duo parte los .md en los renglones vacíos; md_para_cerebro.js pega módulo y sección a cada bloque. Probado: 143 filas de tabla enteras, ningún título suelto.
 - Trampa: duo_ui.ps1 usa $A, $T y $src; PowerShell no distingue mayúsculas, no usar $a ni $t en el script que lo llama. Al buscar botones, filtrar por ControlType Button (el texto del chat también coincide).
