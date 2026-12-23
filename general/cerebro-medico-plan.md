@@ -7,7 +7,8 @@
 - HECHO el 22/12/2026: M27, M28, M34, M36, M37 y M46 cargados en Markdown (35 fuentes). Prioritarios completos.
 - HECHO el 22/12/2026: M26, M29, M30 y M31 cargados en Markdown (39 fuentes).
 - HECHO el 22/12/2026: M32, M23, M39 y M40 cargados en Markdown (43 fuentes). Especialidades completas.
-- HECHO el 22/12/2026: M41, M43, M44, M45 y M40B (ambiental y del viajero, que la guía pedía en M40 y se había omitido) cargados (48 fuentes). El usuario dijo que el cerebro "anda perfecto". Próximo paso, cuando lo pida: M09 (salud mental y psicología médica), M0A química, M0B física, M0C biología, M0D matemática, T1 glosario, T4 normativa.
+- HECHO el 22/12/2026: M41, M43, M44, M45 y M40B (ambiental y del viajero, que la guía pedía en M40 y se había omitido) cargados (48 fuentes). El usuario dijo que el cerebro "anda perfecto".
+- HECHO el 22/12/2026: M09, M0A, M0B, M0C, M0D, T1, T4 y la nota M38B (atragantamiento AHA 2025, corrige a M38) cargados; M30 reemplazado por la versión 1.1. Total 56 fuentes: TODOS los módulos de la guía M00_3 están cargados (T3 no va). Pendiente real: revisión por un médico; revisar M44 con la convocatoria 2027 y M09/M11/T4 si Diputados sanciona la reforma de Salud Mental.
 - Residencias: el Examen Único fue derogado por la Res. 555/2026 (Examen Integrado; sólo Nación, FF. AA. y privados adheridos). Revisar M44 cuando salga la convocatoria 2027.
 - Antes de escribir un módulo, leer qué pide la guía M00_3 para ese código.
 - Leyes: verificar siempre en el texto oficial antes de escribir. La Ley 27.802 (B.O. 6/3/2026) cambió el certificado médico laboral (art. 210 LCT: diagnóstico, tratamiento, días y firma digital); está en M40. argentina.gob.ar/normativa se lee bien con Invoke-WebRequest; usar la página /actualizacion, porque /texto trae la versión original.
