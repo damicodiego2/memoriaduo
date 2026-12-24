@@ -9,3 +9,4 @@ Ruta del proyecto: C:\Users\ADMIN\AppData\Roaming\Duo\entornos\general
 - kit-ia-legal.md — qué es la plataforma demo Kit IA Legal para abogados, dónde está y sus módulos (2026-12-18)
 - cerebro-medico-plan.md — cerebro MEDICO: módulos hechos y faltantes, y método para crearlos y cargarlos (2026-12-22)
 - facebook-tu-moneda-se-pudre.md — perfil, portada y descripción para la página de Facebook, dónde están (2026-12-18)
+- cerebro-abogado-plan.md — cerebro SUPER ABOGADO ARGENTINO: repetidas, qué queda y qué falta cargar (2026-12-24)
