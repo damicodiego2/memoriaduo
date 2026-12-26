@@ -1,7 +1,10 @@
-# Cerebro SUPER ABOGADO ARGENTINO: revisión (2026-12-24)
+# Cerebro SUPER ABOGADO ARGENTINO (actualizado 2026-12-25)
 
 - Id 77867bd602a3f6c59b0a. El usuario pidió hacer lo mismo que con MEDICO (ver cerebro-medico-plan.md para método y trampas).
-- 17 fuentes revisadas. NO se borró nada: falta el sí del usuario.
-- Sobran 9: Penalista_AR_00 (x2), 01, 03, 04 (x2), 05 y Cerebro_completo (x2). Todo su contenido está en Penalista_AR_Cerebro_completo_1.pdf (módulos 00 a 05), comparado palabra por palabra: solo cambian cortes de palabras del PDF.
-- Quedan 8: Cerebro_completo_1, 06 Modelos, 07 Videos, Mapa de fuentes, CPP CABA Ley 2303, Capacitación penalista, Balance 2026, Fuero Laboral CABA.
-- Hoy es casi todo penal. Faltan textos oficiales penales (CP, CPPN, CPPF, CPP PBA, 23.737, 24.660, 27.801, etc.) y las demás ramas (civil, familia, sucesiones, laboral, consumidor, comercial, administrativo, previsional).
+- HECHO 24/12: borradas las 9 repetidas con autorización. Quedaron 8: Cerebro_completo_1, 06 Modelos, 07 Videos, Mapa de fuentes, CPP CABA Ley 2303 (al día, incluye Ley 6.905), Capacitación penalista, Balance 2026, Fuero Laboral CABA.
+- HECHO 25/12: cargadas 10 leyes penales oficiales, artículo por artículo (18 fuentes): L01 Código Penal, L02 CPPN, L03 CPPF, L04 CPP PBA, L05 23.737, L06 24.660, L07 27.801 penal juvenil, L08 27.786, L09 Penal Tributario, L10 Contravencional CABA.
+- FALTA, en este orden: (1) base general: Constitución, Código Civil y Comercial, CPCCN; (2) familia, sucesiones, laboral y ART, daños y tránsito, alquileres y contratos, consumidor; (3) sociedades y quiebras, amparo y administrativo, previsional, impuestos, datos personales, honorarios. Numerar desde L11.
+- VIGILAR: proyecto de reforma integral del Contravencional CABA (enviado 7/10/2026; al 25/12 no se encontró sanción); fecha de vigencia de la Ley 27.837 (delitos rurales, B.O. 21/12/2026: las fuentes discrepan); implementación del CPPF por distritos (en CABA, postergada a febrero de 2027 según la prensa).
+- MÉTODO: carpeta C:\Users\ADMIN\Documents\Cerebro ABOGADO. Bajar el HTML a oficiales\; herramientas\ley_a_md.js lo pasa a para_cargar\Abogado_AR_Lxx_*.md; herramientas\cargar_en_abogado.ps1 -Archivo ... -Codigo Lxx lo sube (de a una, unos segundos cada una).
+- ley_a_md.js: argumento 5 desde=2 si la ley aprobatoria trae sus propios artículos antes del código; variables de entorno EPI=1 (títulos de artículo arriba, como el CPPN), NOTA, DESDE_TXT y HASTA_TXT (recortar una ley dentro de otra).
+- Trampas: Juristeca incluye los textos ANTERIORES de cada artículo (el script los quita); revisar que no queden anexos pegados al último artículo; los buscadores muestran notas viejas de Diario Judicial con fecha de hoy.
