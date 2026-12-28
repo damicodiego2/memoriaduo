@@ -14,3 +14,7 @@
 ## Pendiente
 - Medio de pago, email de soporte, contenido real del producto, precio final, testimonios reales.
 - Confirmar que el link de entrega sea el correcto: hoy es la landing de venta, no un producto aparte.
+
+## CORRECCIÓN 2026-12-28 (confirmado por el usuario)
+- "Tu moneda se pudre" es un JUEGO GRATIS: cosechás fruta, la fruta es tu plata y se pudre; la podrida contagia al resto; se gasta o se hace mermelada. NO es una guía de ahorro: la landing (index.html, Netlify e Impultienda) describe una guía inventada y hay que rehacerla antes de pautar. Falta el enlace del juego.
+- Comerciales en ElevenLabs (cuenta creator): el primero en el flow XApPqcEB5ybOwMgBwnid (3:4); 4 ángulos nuevos 9:16 en el flow Haibud1HLLhVyg7cBkv8 (humor, desafío, curiosidad, error). Receta: voz eleven_v4 argentina + retrato gpt-image-2.5-sunburst 9:16 + heygen-avatar6-turbo; unos 2.100 créditos por video de 13 s. Copias en C:\Users\ADMIN\Desktop\Tu moneda se pudre\Videos.
